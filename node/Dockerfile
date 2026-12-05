@@ -1,1 +1,1 @@
-FROM node:24.10.0-trixie
+FROM node:24.23.0-trixie
