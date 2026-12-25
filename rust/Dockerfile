@@ -1,1 +1,1 @@
-FROM rust:1.90.0-trixie
+FROM rust:1.100.1-trixie
